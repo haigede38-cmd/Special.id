@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #fffbe6 0%, #fff 100%);
+    font-family: 'Montserrat', sans-serif;
+    position: relative;
+}
+
+#fireworks-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 3;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0);
+}
+
+.content {
+    backdrop-filter: blur(6px);
+    background: rgba(255, 255, 255, 0.82);
+    border-radius: 24px;
+    box-shadow: 0 8px 24px 0 rgba(205, 187, 103, 0.17);
+    padding: 42px 32px;
+    max-width: 500px;
+    text-align: center;
+    border: 2.5px solid #ceb360;
+}
+
+.content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: #ceb360;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    margin-top: 0;
+    text-shadow: 0 2px 8px #ece4c3dd, 0 0 1px #ceb360;
+}
+
+.content h2 {
+    color: #fff;
+    font-size: 1.8rem;
+    background: linear-gradient(90deg, #ceb360 20%, #ffe58f 80%);
+    display: inline-block;
+    padding: 6px 30px;
+    border-radius: 40px 40px 40px 0;
+    margin: 16px 0 12px;
+    font-weight: 700;
+    box-shadow: 0 3px 12px #ceb36020;
+}
+
+.content p {
+    color: #a48733;
+    font-size: 1.3rem;
+    margin: 0 0 18px 0;
+}
+
+.from {
+    margin-top: 30px;
+    color: #ceb360;
+    letter-spacing: 1.5px;
+    font-style: italic;
+    font-size: 1.2rem;
+}
+.from span {
+    font-weight: bold;
+    color: #b3a166;
+}
+
+@media (max-width: 650px) {
+    .content {
+        padding: 20px 7vw;
+        font-size: 1rem;
+    }
+    .content h1 {
+        font-size: 2rem;
+    }
+    .content h2 {
+        font-size: 1.2rem;
+        padding: 4px 18px;
+    }
+    .from {
+        font-size: 1.01rem;
+    }
+}
+
+/* Decorative gold flicker */
+h1 {
+    animation: gold-glow 3s infinite alternate;
+}
+@keyframes gold-glow {
+    0% { text-shadow: 0 2px 8px #ceb36055, 0 0 1px #ceb360;}
+    100% { text-shadow: 0 2px 32px #ffd700, 0 0 2px #fff2b1;}
+}
